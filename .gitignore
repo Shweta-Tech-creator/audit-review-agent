@@ -1,0 +1,21 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local runtime data, databases, and uploaded files
+data/
+
+# OS & IDE files
+.DS_Store
+.vscode/
+.idea/
