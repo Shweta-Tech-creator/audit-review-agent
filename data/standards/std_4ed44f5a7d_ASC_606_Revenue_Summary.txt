@@ -1,0 +1,5 @@
+ASC 606-10-25 Performance Obligations and Transfer of Control
+An entity shall recognize revenue when (or as) the entity satisfies a performance obligation by transferring a promised good or service (that is, an asset) to a customer. An asset is transferred when (or as) the customer obtains control of that asset.
+
+ASC 606-10-55 Bill-and-Hold Arrangements
+For a customer to have obtained control of a product in a bill-and-hold arrangement, the reason must be substantive, the product must be identified separately, ready for physical transfer, and the entity cannot have the ability to use the product or direct it to another customer.

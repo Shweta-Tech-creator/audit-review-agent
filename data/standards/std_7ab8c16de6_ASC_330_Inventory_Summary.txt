@@ -1,0 +1,2 @@
+ASC 330-10-35 Subsequent Measurement - Lower of Cost and Net Realizable Value
+Inventory measured using any method other than LIFO or the retail inventory method shall be measured at the lower of cost and net realizable value (NRV). When the utility of goods is no longer as great as their cost due to obsolescence or market decline, a write-down to NRV shall be recognized as a loss.

@@ -1,0 +1,2 @@
+ASC 360-10-35 Impairment or Disposal of Long-Lived Assets
+A long-lived asset shall be tested for recoverability whenever events or changes in circumstances indicate that its carrying amount may not be recoverable. Changes in estimated useful life must be supported by engineering or operational evidence and accounted for prospectively.

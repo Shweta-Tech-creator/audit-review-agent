@@ -12,8 +12,7 @@ __pycache__/
 !.env.example
 .streamlit/secrets.toml
 
-# Local runtime data, databases, and uploaded files
-data/
+# Note: data/ is tracked so demo workpapers, standards, and DBs load on deploy.
 
 # OS & IDE files
 .DS_Store
